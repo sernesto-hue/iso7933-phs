@@ -1,0 +1,6 @@
+{
+  "name": "ISO 7933 — Indice de Sudation Requise & PHS",
+  "description": "Calculateur scientifique et générateur de programme Python standardisé pour l'indice de sudation requise (SWreq) et le modèle de contrainte thermique prévisible (PHS) selon les normes ISO 7933:2023 et ISO 7726.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
